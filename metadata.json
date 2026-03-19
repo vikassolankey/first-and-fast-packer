@@ -1,0 +1,7 @@
+{
+  "name": "First & Fast Packers and Movers",
+  "description": "Premium logistics and relocation services. Safe, fast, and trusted packers and movers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

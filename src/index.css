@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0D1028;
+  --color-accent: #D4A017;
+  --color-bg-light: #F5F5F5;
+  --color-text-main: #1A1A1A;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-text-main font-sans;
+  }
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent;
+}
+
+/* Google Translate Footer Styling */
+.google-translate-container select {
+  @apply bg-white/10 border border-white/20 text-white text-[10px] px-2 py-1 rounded w-auto max-w-[120px] focus:outline-none focus:ring-1 focus:ring-accent transition-all cursor-pointer;
+}
+
+.google-translate-container .goog-te-gadget-simple {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.25rem !important;
+}
+
+.google-translate-container .goog-te-gadget {
+  font-family: var(--font-sans) !important;
+  font-size: 10px !important;
+  color: #6B7280 !important; /* Gray-500 hex */
+}
+
+.google-translate-container .goog-te-gadget-icon {
+  display: none !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
