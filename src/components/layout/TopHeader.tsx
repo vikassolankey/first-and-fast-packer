@@ -22,6 +22,9 @@ export const TopHeader = () => (
         <a href="mailto:first.fastpackersmovers@gmail.com" className="flex items-center gap-1 hover:text-accent transition-colors">
           <Mail size={14} /> first.fastpackersmovers@gmail.com
         </a>
+        <a href="mailto:firstandfastpackersmovers@gmail.com" className="flex items-center gap-1 hover:text-accent transition-colors">
+          <Mail size={14} /> firstandfastpackersmovers@gmail.com
+        </a>
         <div className="flex items-center gap-3">
           <a href="tel:8076077865" className="hover:text-accent transition-colors">8076077865</a>
           <span>/</span>

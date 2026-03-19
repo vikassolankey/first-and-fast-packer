@@ -64,6 +64,8 @@ export const Footer = () => (
         </ul>
       </div>
 
+     
+
       <div>
         <h4 className="text-lg font-bold mb-6 border-b border-accent w-fit pb-1">Contact Info</h4>
         <div className="space-y-4 text-gray-400 text-sm">
@@ -78,6 +80,10 @@ export const Footer = () => (
           <div className="flex items-center gap-3">
             <Mail size={18} className="text-accent shrink-0" />
             <p className="break-all">first.fastpackersmovers@gmail.com</p>
+          </div>
+          <div className="flex items-center gap-3">
+            <Mail size={18} className="text-accent shrink-0" />
+            <p className="break-all">firstandfastpackersmovers@gmail.com</p>
           </div>
           
           <div className="pt-6 border-t border-white/5 mt-6">

@@ -6,18 +6,34 @@ const Branches = () => {
     {
       city: "Indirapuram, Ghaziabad",
       address: "Plot No.711/12 G, Nearby Siddhida Associates Nyay Khand I, Indirapuram, Ghaziabad, Uttar Pradesh 201014",
-      phone: "+91 8076077865",
-      email: "first.fastpackersmovers@gmail.com",
+      phones: ["+91 8076077865", "+91 9953569512"],
+      emails: ["first.fastpackersmovers@gmail.com", "firstandfastpackersmovers@gmail.com"],
       timing: "Open 24/7",
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.838960559471!2d77.3686!3d28.634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce56340000001%3A0x88989a0665f9797d!2sIndirapuram%2C%20Ghaziabad%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1710750000000!5m2!1sen!2sin"
     },
     {
       city: "Baghpat, Uttar Pradesh",
       address: "House No. 319 Ground Floor S/O Raghuvir Singh Village Sunehra Khekra Block Major Road District Baghpat 250101 Uttar Pradesh India",
-      phone: "+91 9953569512",
-      email: "first.fastpackersmovers@gmail.com",
+      phones: ["+91 8076077865", "+91 9953569512"],
+      emails: ["first.fastpackersmovers@gmail.com", "firstandfastpackersmovers@gmail.com"],
       timing: "Open 24/7",
       mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3493.5746726543177!2d77.26573867530666!3d28.851722875533165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390da6526139e5b7%3A0x6d97e2f5b3365856!2sKhekra%2C%20Uttar%20Pradesh%20250101!5e0!3m2!1sen!2sin!4v1710750500000!5m2!1sen!2sin"
+    },
+    {
+      city: "Harola, Noida (Branch 1)",
+      address: "Ground Floor Sharma Market, Near Mahila Park, Shree Jee Complex, Harola, Noida-201301, Uttar Pradesh",
+      phones: ["+91 8076077865", "+91 9953569512"],
+      emails: ["first.fastpackersmovers@gmail.com", "firstandfastpackersmovers@gmail.com"],
+      timing: "Open 24/7",
+      mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.101683294884!2d77.3283!3d28.596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce56340000001%3A0x88989a0665f9797d!2sHarola%2C%20Noida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1710750000000!5m2!1sen!2sin"
+    },
+    {
+      city: "Harola, Noida (Branch 2)",
+      address: "Ground Floor Near Baba Market Harola, Noida, Gautam Buddha Nagar-201301, Uttar Pradesh, India",
+      phones: ["+91 8076077865", "+91 9953569512"],
+      emails: ["first.fastpackersmovers@gmail.com", "firstandfastpackersmovers@gmail.com"],
+      timing: "Open 24/7",
+      mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.101683294884!2d77.3283!3d28.596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce56340000001%3A0x88989a0665f9797d!2sHarola%2C%20Noida%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1710750500000!5m2!1sen!2sin"
     }
   ];
 
@@ -71,35 +87,38 @@ const Branches = () => {
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                      <div className="flex items-start gap-4">
-                        <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
-                          <Phone size={24} />
-                        </div>
-                        <div>
-                          <h4 className="font-bold text-gray-900 mb-1">Phone</h4>
-                          <p className="text-gray-600">{branch.phone}</p>
-                        </div>
+                      <div>
+                        <h4 className="font-bold text-gray-900 mb-2">Phone</h4>
+                        {branch.phones.map((phone, i) => (
+                          <div key={i} className="flex items-start gap-4 mb-2">
+                            <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
+                              <Phone size={24} />
+                            </div>
+                            <p className="text-gray-600">{phone}</p>
+                          </div>
+                        ))}
                       </div>
-
-                      <div className="flex items-start gap-4">
-                        <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
-                          <Clock size={24} />
-                        </div>
-                        <div>
-                          <h4 className="font-bold text-gray-900 mb-1">Timing</h4>
+                      <div>
+                        <h4 className="font-bold text-gray-900 mb-2">Timing</h4>
+                        <div className="flex items-start gap-4">
+                          <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
+                            <Clock size={24} />
+                          </div>
                           <p className="text-gray-600">{branch.timing}</p>
                         </div>
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4">
-                      <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
-                        <Mail size={24} />
-                      </div>
-                      <div>
-                        <h4 className="font-bold text-gray-900 mb-1">Email</h4>
-                        <p className="text-gray-600">{branch.email}</p>
-                      </div>
+                    <div>
+                      <h4 className="font-bold text-gray-900 mb-2">Email</h4>
+                      {branch.emails.map((email, i) => (
+                        <div key={i} className="flex items-start gap-4 mb-2">
+                          <div className="bg-white p-3 rounded-xl shadow-sm text-accent">
+                            <Mail size={24} />
+                          </div>
+                          <p className="text-gray-600">{email}</p>
+                        </div>
+                      ))}
                     </div>
                   </div>
 

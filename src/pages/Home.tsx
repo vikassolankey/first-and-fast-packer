@@ -3,6 +3,7 @@ import { Stats } from '../components/sections/Stats';
 import { WhoWeAre } from '../components/sections/WhoWeAre';
 import { Services } from '../components/sections/Services';
 import { WhyChooseUs } from '../components/sections/WhyChooseUs';
+import { VerifiedProfiles } from '../components/sections/VerifiedProfiles';
 import { MovingProcess } from '../components/sections/MovingProcess';
 import { PackingMaterials } from '../components/sections/PackingMaterials';
 import { Gallery } from '../components/sections/Gallery';
@@ -18,6 +19,7 @@ const Home = ({ onOpenQuote }: { onOpenQuote: () => void }) => (
     <Stats />
     <WhoWeAre />
      <WhyChooseUs />
+    <VerifiedProfiles />
     <MovingProcess />
     <Services onOpenQuote={onOpenQuote} />
    

@@ -26,6 +26,7 @@ export const ContactForm = () => (
               <div>
                 <p className="text-xs text-gray-500 uppercase font-bold tracking-widest">Email Us</p>
                 <p className="text-lg font-bold">first.fastpackersmovers@gmail.com</p>
+                <p className="text-lg font-bold">firstandfastpackersmovers@gmail.com</p>
               </div>
             </div>
           </div>
